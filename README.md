@@ -22,7 +22,7 @@ npm run preview
 
 The repository includes a GitHub Actions workflow that builds and publishes the app to Pages when changes are pushed to `main`. Enable Pages for the repository with **Settings → Pages → Build and deployment → GitHub Actions** if it is not enabled automatically. The deployment uses hash-based routes so direct page refreshes work on GitHub Pages project sites.
 
-The production asset base is configured for the `swiggy-campusloop` repository. The public site URL will be `https://<your-github-username>.github.io/swiggy-campusloop/`.
+The production asset base is configured for the `swiggy-campusloop` repository. For the `Ariha1510` account, the public site URL will be `https://ariha1510.github.io/swiggy-campusloop/`.
 
 ## Demo flow
 
